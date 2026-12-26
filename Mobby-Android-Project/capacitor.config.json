@@ -1,0 +1,7 @@
+{
+  "appId": "com.mobby.app",
+  "appName": "buybye",
+  "webDir": "www",
+  "backgroundColor": "#ffffff",
+  "android": { "allowMixedContent": false }
+}

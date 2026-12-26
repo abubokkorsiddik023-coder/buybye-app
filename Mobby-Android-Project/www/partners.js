@@ -1,0 +1,13 @@
+/* PARTNER WEBSITES — edit this file to point to each company's real website / product pages.
+   When a customer taps a product on a partner company page, buybye opens the product's url.
+   If a product has no url here, the company's "site" is opened instead. */
+window.PARTNERS = {
+  noor:   { site: 'https://example.com/al-noor-mobiles',   products: { phone: 'https://example.com/al-noor-mobiles/nova-x5-pro', tablet: 'https://example.com/al-noor-mobiles/tab-s-lite', watch: 'https://example.com/al-noor-mobiles/smart-watch-fit-2', buds: 'https://example.com/al-noor-mobiles/nova-buds-air' } },
+  layali: { site: 'https://example.com/layali-fashion',    products: { sneaker: 'https://example.com/layali-fashion/pace-runner', bag: 'https://example.com/layali-fashion/classic-tote', dress: 'https://example.com/layali-fashion/evening-dress', glasses: 'https://example.com/layali-fashion/sun-glasses' } },
+  dar:    { site: 'https://example.com/dar-al-athath',     products: { sofa: 'https://example.com/dar-al-athath/corner-sofa', chair: 'https://example.com/dar-al-athath/lounge-chair', lamp: 'https://example.com/dar-al-athath/floor-lamp', table: 'https://example.com/dar-al-athath/coffee-table' } },
+  tech:   { site: 'https://example.com/salmiya-electronics', products: { laptop: 'https://example.com/salmiya-electronics/nova-book-14', tv: 'https://example.com/salmiya-electronics/smart-tv-43', speaker: 'https://example.com/salmiya-electronics/bt-speaker', headphones: 'https://example.com/salmiya-electronics/headphones' } },
+  jahra:  { site: 'https://example.com/jahra-beauty',      products: { beauty: 'https://example.com/jahra-beauty/glow-set', perfume: 'https://example.com/jahra-beauty/perfume', cream: 'https://example.com/jahra-beauty/moisture-cream', lipstick: 'https://example.com/jahra-beauty/lipstick' } },
+  hp:     { site: 'https://example.com/hawally-phones',    products: { aero12: 'https://example.com/hawally-phones/aero-12', aero12p: 'https://example.com/hawally-phones/aero-12-pro', aeropad: 'https://example.com/hawally-phones/aero-pad', aerobuds: 'https://example.com/hawally-phones/aero-buds' } },
+  fh:     { site: 'https://example.com/farwaniya-home',    products: { fridge: 'https://example.com/farwaniya-home/mini-fridge', fryer: 'https://example.com/farwaniya-home/air-fryer', lamp2: 'https://example.com/farwaniya-home/table-lamp', chair2: 'https://example.com/farwaniya-home/dining-chair' } },
+  kf:     { site: 'https://example.com/kuwait-fit',        products: { dumbbell: 'https://example.com/kuwait-fit/dumbbell-set', trail: 'https://example.com/kuwait-fit/trail-runner', tracker: 'https://example.com/kuwait-fit/fit-tracker', mat: 'https://example.com/kuwait-fit/yoga-mat' } }
+};
